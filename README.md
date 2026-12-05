@@ -1,6 +1,6 @@
 ### EX5 Information Retrieval Using Boolean Model in Python
-### DATE: 27/08/2026
-### REG NO : 212223230163
+### DATE: 07/11/2026
+### REG NO : 212225233002
 ### AIM: To implement Information Retrieval Using Boolean Model in Python.
 ### Description:
 <div align = "justify">
